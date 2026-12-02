@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sf-quiz-v1';
+const CACHE_NAME = 'sf-quiz-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
